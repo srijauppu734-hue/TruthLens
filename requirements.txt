@@ -1,0 +1,13 @@
+
+streamlit
+pillow
+numpy
+opencv-python
+pandas
+plotly
+transformers
+torch
+torchvision
+librosa
+soundfile
+matplotlib
