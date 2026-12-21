@@ -11,3 +11,4 @@ torchvision
 librosa
 soundfile
 matplotlib
+opencv-python-headless
